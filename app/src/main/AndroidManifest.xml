@@ -1,9 +1,12 @@
+
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
         android:allowBackup="false"
+        android:icon="@drawable/ic_launcher"
         android:label="دوز پلاس"
         android:supportsRtl="true"
         android:theme="@style/Theme.DoozPlus">
+
         <activity
             android:name=".MainActivity"
             android:exported="true">
@@ -12,5 +15,6 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
     </application>
 </manifest>
